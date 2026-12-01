@@ -4,47 +4,44 @@
 【纯 IP 统计】
  电信节点: 5 个
  移动节点: 5 个
- 联通节点: 4 个
+ 联通节点: 1 个
  优选IP  : 0 个
  优选域名: 20 个
 -----------------------------------
 【汇总统计】
  原始抓取: 35 条
- 重复过滤: 1 条
- 去重实有: 34 个
+ 重复过滤: 4 条
+ 去重实有: 31 个
 ===================================
 
-104.18.40.152#电信
-104.18.42.221#电信
-104.18.45.223#电信
-172.64.144.224#电信
-172.64.153.173#电信
-172.64.42.1#移动
-172.64.147.67#移动
-172.64.147.104#移动
+104.18.40.77#电信
+104.18.32.213#电信
+162.159.60.46#电信
+162.159.60.239#电信
+172.64.153.226#电信
+104.18.46.37#移动
+104.18.42.221#移动
+104.18.43.202#移动
+172.64.146.28#移动
 172.65.230.154#移动
-172.65.231.141#移动
-104.18.40.77#联通
-104.18.40.189#联通
-162.159.135.65#联通
-172.64.153.226#联通
-img.css.sd
-ip.skk.moe
-www.5h.com
-cdn.2158.cc
-cf.xreak.top
-ikankeji.com
-ping.ctrl.li
-cf.553314.xyz
+172.64.159.26#联通
+cdn.cnno.de
+cf-node.1o.ee
+cf-site.1o.ee
+www.swowd.com
+cf2.996616.xyz
 cfyx.qdqqd.com
 www.oopt.eu.cc
-zj.7star.eu.cc
-cfyx.hwc.qsesvick.top
+test2.509666.xyz
+www.galgamex.net
+cf.blogluo.eu.org
+cf-ip-node.vov.moe
+cf-ip-site.vov.moe
 harbor58.cf.123456.xyz
-cf-cname.xingpingcn.top
+a.cloudflare.182682.xyz
 komga.aqua-aria.company
-cfyx.aliyun.20237737.xyz
+m.cloudflare.182682.xyz
 cfyx.dnspod.20237737.xyz
-ctsg.cfyx.aliyun.20237737.xyz
-china-mobile.cname.cloudflare.468123.xyz
-china-telecom.cname.cloudflare.468123.xyz
+aaa.cloudflare.182682.xyz
+css.cloudflare.182682.xyz
+test.cloudflare.182682.xyz
