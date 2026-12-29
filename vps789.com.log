@@ -3,10 +3,10 @@
 ===================================
 【纯 IP 统计】
  电信节点: 5 个
- 移动节点: 4 个
+ 移动节点: 3 个
  联通节点: 5 个
  优选IP  : 0 个
- 优选域名: 19 个
+ 优选域名: 20 个
 -----------------------------------
 【汇总统计】
  原始抓取: 35 条
@@ -14,36 +14,36 @@
  去重实有: 33 个
 ===================================
 
-104.18.39.78#电信
-162.159.60.46#电信
-172.64.144.170#电信
-172.64.154.204#电信
-108.162.198.179#电信
-104.18.33.225#移动
-172.64.145.144#移动
+104.18.32.213#电信
+172.64.154.186#电信
+172.64.155.159#电信
+172.64.156.130#电信
+172.64.156.156#电信
+162.159.60.46#移动
+172.64.159.79#移动
 172.64.154.211#移动
-172.64.155.159#移动
-172.67.64.66#联通
+104.16.76.81#联通
 104.18.42.221#联通
 104.19.61.209#联通
-172.64.147.110#联通
+104.17.250.172#联通
 162.159.143.235#联通
 cf.1o.ee
-cdn.2158.cc
-www.azul.com
+cdn.cnno.de
+p.etime.vip
+cf-node.1o.ee
 cf-site.1o.ee
-cdn.jwcmdr.top
-video.ouo.chat
-cdn1.jwcmdr.top
+cf.107211.xyz
+idc.urkeji.com
+test.509666.xyz
+9.cf.3666888.xyz
+www.maricopa.edu
 cf.blogluo.eu.org
-web.yanling.pp.ua
 123.cf.3666888.xyz
 cf-ip-node.vov.moe
+cf-ip-site.vov.moe
+qocu.cf.3666888.xyz
 a.cloudflare.182682.xyz
-cf-cname.xingpingcn.top
 m.cloudflare.182682.xyz
 cf.cloudflare.182682.xyz
-cloudflare.cdn.sjzhk.top
-aaa.cloudflare.182682.xyz
 css.cloudflare.182682.xyz
 test.cloudflare.182682.xyz
